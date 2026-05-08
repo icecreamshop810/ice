@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoops & Smiles | Ice Cream Shop</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-ice-cream logo-icon"></i>
+                Scoops & Smiles
+            </a>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#offers">Offers</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+            </nav>
+            <a href="#contact" class="btn btn-primary nav-btn">Order Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero fade-in">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">100% Natural Ingredients</span>
+                <h1 class="hero-title">Taste the Sweet <span class="highlight">Happiness</span></h1>
+                <p class="hero-subtitle">Indulge in our carefully crafted, artisanal ice cream made fresh daily. A treat
+                    for every occasion!</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary btn-large">View Menu <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#about" class="btn btn-secondary btn-large">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-img-placeholder">
+                    <img src="assets/hero_banner_1772702596941.png" alt="Happy Ice Cream Shop">
+                </div>
+                <div class="floating-shape shape-1"></div>
+                <div class="floating-shape shape-2"></div>
+            </div>
+        </div>
+        <div class="wave-bottom">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C54.67,105.79,112.59,101.44,166.4,85.12,221.78,68.3,271.74,67.63,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section bg-cream fade-in">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Our Sweet Menu</h2>
+                <p class="section-description">Discover our signature flavors, crafted with love and the finest
+                    ingredients.</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Chocolate -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="assets/chocolate_scoop_1772702758707.png"
+                            alt="Chocolate Ice Cream"></div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-title">Rich Chocolate</h3>
+                        <p class="menu-desc">Deep, dark, and perfectly sweet.</p>
+                        <div class="menu-footer">
+                            <span class="price">$4.50</span>
+                            <button class="btn btn-icon"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vanilla -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="assets/vanilla_scoop_1772702797916.png"
+                            alt="Vanilla Ice Cream"></div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-title">Classic Vanilla Bean</h3>
+                        <p class="menu-desc">Made with real Madagascar vanilla.</p>
+                        <div class="menu-footer">
+                            <span class="price">$4.00</span>
+                            <button class="btn btn-icon"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Strawberry -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="assets/strawberry_scoop_1772702817985.png"
+                            alt="Strawberry Ice Cream"></div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-title">Fresh Strawberry</h3>
+                        <p class="menu-desc">Bursting with ripe strawberry chunks.</p>
+                        <div class="menu-footer">
+                            <span class="price">$4.50</span>
+                            <button class="btn btn-icon"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mango -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="assets/mango_scoop_1772702929216.png" alt="Mango Ice Cream">
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-title">Tropical Mango</h3>
+                        <p class="menu-desc">A refreshing, sunny delight.</p>
+                        <div class="menu-footer">
+                            <span class="price">$5.00</span>
+                            <button class="btn btn-icon"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cookies & Cream -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper"><img src="assets/cookies_cream_scoop_1772702951356.png"
+                            alt="Cookies & Cream Ice Cream"></div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-title">Cookies & Cream</h3>
+                        <p class="menu-desc">Crunchy chocolate cookies in vanilla.</p>
+                        <div class="menu-footer">
+                            <span class="price">$5.00</span>
+                            <button class="btn btn-icon"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mint Choco Chip -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper placeholder-img">Mint</div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-title">Mint Chocolate Chip</h3>
+                        <p class="menu-desc">Cool mint with dark chocolate flakes.</p>
+                        <div class="menu-footer">
+                            <span class="price">$4.50</span>
+                            <button class="btn btn-icon"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-primary">Download Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section id="offers" class="section bg-pink text-white fade-in">
+        <div class="container">
+            <div class="offers-container">
+                <div class="offers-text">
+                    <h2 class="section-title">Special Offers</h2>
+                    <h3 class="offer-headline">Buy 2 Get 1 Free on Sundaes!</h3>
+                    <p class="offer-desc">Treat yourself and your friends to our famous sundaes building your ultimate
+                        dream dessert.</p>
+                    <div class="offer-features">
+                        <div class="feature-item"><i class="fa-solid fa-check-circle"></i> Valid all week</div>
+                        <div class="feature-item"><i class="fa-solid fa-check-circle"></i> Unlimited toppings</div>
+                        <div class="feature-item"><i class="fa-solid fa-check-circle"></i> Any flavor combination</div>
+                    </div>
+                    <a href="#contact" class="btn btn-light mt-3">Claim Offer</a>
+                </div>
+                <div class="offers-image placeholder-img">
+                    Sundae Image Here
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section fade-in">
+        <div class="container about-container">
+            <div class="about-image placeholder-img">
+                Shop Interior / Ingredients
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">Crafting Smiles Since 2010</h2>
+                <p>Welcome to Scoops & Smiles, where every batch is a labor of love. We started with a simple mission:
+                    to create the most delicious, real, and heartwarming ice cream.</p>
+                <p>We source our ingredients from local dairy farms and select the freshest fruits to ensure that what
+                    you taste is 100% natural goodness. No artificial flavors, just pure joy in a cone!</p>
+                <div class="stats-row mt-3">
+                    <div class="stat-item">
+                        <h4 class="stat-number">50+</h4>
+                        <span class="stat-label">Flavors Created</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="stat-number">100%</h4>
+                        <span class="stat-label">Natural Ingredients</span>
+                    </div>
+                    <div class="stat-item">
+                        <h4 class="stat-number">15K+</h4>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section bg-cream fade-in">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Follow The Sweetness</h2>
+                <p class="section-description">Tag us @ScoopsAndSmiles to be featured on our wall of joy!</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item item-large placeholder-img">Gallery 1</div>
+                <div class="gallery-item placeholder-img">Gallery 2</div>
+                <div class="gallery-item placeholder-img">Gallery 3</div>
+                <div class="gallery-item placeholder-img">Gallery 4</div>
+                <div class="gallery-item item-wide placeholder-img">Gallery 5</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section bg-light-mint fade-in">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"The best strawberry ice cream I have ever had! It's so fresh and tastes
+                        exactly like real strawberries. Highly recommend the waffle cones!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div class="reviewer-info">
+                            <h4>Sarah Jenkins</h4>
+                            <span>Local Guide</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="review-text">"Amazing place to bring the kids. The staff is so friendly, and the mint
+                        chocolate chip is out of this world. The vibe of the shop is so adorable and fun."</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div class="reviewer-info">
+                            <h4>Mike T.</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"I love that they use all-natural ingredients. It makes a huge difference.
+                        The seasonal mango sorbet is life-changing!"</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div class="reviewer-info">
+                            <h4>Emily R.</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section fade-in">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">Visit Us</h2>
+                <p class="mb-3">We would love to see you! Come and grab a scoop (or three).</p>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="info-text">
+                        <h4>Location</h4>
+                        <p>123 Sweet Street, Sugar City, SC 12345</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                    <div class="info-text">
+                        <h4>Opening Hours</h4>
+                        <p>Mon-Fri: 11:00 AM - 9:00 PM</p>
+                        <p>Sat-Sun: 10:00 AM - 10:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="info-text">
+                        <h4>Contact Us</h4>
+                        <p>(555) 123-4567</p>
+                        <p>hello@scoopsandsmiles.com</p>
+                    </div>
+                </div>
+
+                <div class="social-links mt-3">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-container form-card">
+                <h3>Send a Message</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-control" required>
+                            <option value="" disabled selected>Subject</option>
+                            <option value="catering">Catering Inquiry</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message <i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo text-white">
+                    <i class="fa-solid fa-ice-cream logo-icon"></i>
+                    Scoops & Smiles
+                </a>
+                <p class="mt-2 text-white-70">Spreading happiness one scoop at a time. Made with love and real
+                    ingredients.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#offers">Special Offers</a>
+                    <a href="#about">About Us</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Allergen Information</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Scoops & Smiles Ice Cream Shop. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating AI Chatbot Widget -->
+    <div id="chatbot-widget" class="chatbot-widget">
+        <div id="chatbot-window" class="chatbot-window">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>Scoops Assistant</span>
+                </div>
+                <button id="chatbot-close" class="chatbot-close-btn" aria-label="Close chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <iframe 
+                id="chatbot-iframe"
+                src="https://www.chatbase.co/chatbot-iframe/RrCChM7oYhtGADfaF9mkg"
+                title="Scoops & Smiles AI Assistant"
+                frameborder="0"
+                allow="microphone"
+                class="chatbot-iframe">
+            </iframe>
+        </div>
+        <button id="chatbot-toggle" class="chatbot-toggle-btn" aria-label="Open chat assistant">
+            <i class="fa-solid fa-comments chatbot-icon-open"></i>
+            <i class="fa-solid fa-xmark chatbot-icon-close"></i>
+            <span class="chatbot-pulse"></span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
